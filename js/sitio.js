@@ -17,7 +17,7 @@
   });
 
   safe(function () {
-    var sel = ".osc .kicker, .osc .h2, .osc .sub, .osc .card, .osc .paso, .osc .seg li, .trabajos .trab, .trab-cab, .osc .faq details";
+    var sel = ".osc .kicker, .osc .h2, .osc .sub, .osc .card, .osc .paso, .osc .seg li, .trabajos .trab, .trab-cab, .osc .faq details, .persona--foto";
     var els = Array.prototype.slice.call(document.querySelectorAll(sel));
     function mostrarTodo() { els.forEach(function (el) { el.classList.add("visible"); }); }
     if (!("IntersectionObserver" in window)) return mostrarTodo();
