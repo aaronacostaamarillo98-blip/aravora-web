@@ -7,7 +7,7 @@
 <meta name="description" content="Asistentes de IA conectados a tus sistemas: tus vendedores consultan saldo, stock y precios por WhatsApp, y la gerencia recibe el resumen de la semana. Hecho en Paraguay.">
 <meta name="theme-color" content="#0A1114">
 <meta property="og:title" content="aravora.studio · Asistentes de IA para empresas">
-<meta property="og:description" content="Tu equipo vende. La IA busca los datos.">
+<meta property="og:description" content="Tu empresa, a la altura de lo que vende.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aaronacostaamarillo98-blip.github.io/aravora-web/">
 <meta property="og:image" content="https://aaronacostaamarillo98-blip.github.io/aravora-web/compartir.jpg?v=3011">
@@ -16,10 +16,9 @@
 <meta property="og:image:alt" content="Chat de WhatsApp donde el asistente de IA de aravora responde saldo y stock de un cliente">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315232B'/%3E%3Cg fill='none' stroke='%239FD4C6' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M12 40a20 20 0 0 1 40 0'/%3E%3Cpath d='M19 40a13 13 0 0 1 26 0' opacity='.6'/%3E%3Cpath d='M26 40a6 6 0 0 1 12 0' opacity='.35'/%3E%3C/g%3E%3Cline x1='9' y1='47' x2='55' y2='47' stroke='%23EDF0EE' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Poppins:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="simple.css?v=2711b">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="simple.css?v=0212c">
 <script>
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -51,44 +50,21 @@
 <main>
 
   <!-- 1. INICIO -->
-  <section class="hero" id="inicio" aria-labelledby="hero-t">
+  <section class="hero hero--foto" id="inicio" aria-labelledby="hero-t">
+    <img class="hero-img" src="img/hero-escritorio.webp" srcset="img/hero-escritorio.webp 1672w, img/hero-escritorio-2x.webp 3344w" sizes="100vw" width="1672" height="941" alt="Una MacBook con la web de Entrena tu mente y un iPhone con el asistente de ventas respondiendo por chat" fetchpriority="high">
     <div class="cont">
-      <div>
-        <p class="kicker">Inteligencia artificial para empresas · Paraguay</p>
-        <h1 id="hero-t">Tu equipo vende. <em>La IA busca los datos.</em></h1>
-        <p class="hero-p">Tus vendedores consultan saldo, stock y precios por WhatsApp, y la gerencia recibe el resumen de la semana. Conectado a tu sistema, sin tocarlo.</p>
+      <div class="hero-copy">
+        <p class="kicker">Webs · Asistentes de IA · Software</p>
+        <h1 id="hero-t">Tu empresa, <em>a la altura</em> de lo que vende.</h1>
+        <p class="hero-p">Webs que te traen consultas y asistentes de IA que responden saldo, stock y precios por WhatsApp. Conectados a tu sistema, sin tocarlo.</p>
         <div class="botones">
           <a class="btn btn--menta" data-wa="Hola, quiero agendar una demostración del asistente de IA" data-producto="Demo" href="https://wa.me/595992955763?text=Hola%2C%20quiero%20agendar%20una%20demostraci%C3%B3n%20del%20asistente%20de%20IA" target="_blank" rel="noopener">Agendar demostración</a>
-          <a class="btn btn--borde" data-wa="Hola, tengo una consulta sobre los asistentes de IA" data-producto="Consulta general" href="https://wa.me/595992955763?text=Hola%2C%20tengo%20una%20consulta%20sobre%20los%20asistentes%20de%20IA" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+          <a class="btn btn--borde" href="#webs">Ver trabajos</a>
         </div>
         <p class="hero-nota">Te mostramos una demo con datos de tu rubro. Sin compromiso.</p>
       </div>
-
-      <figure class="tel" aria-label="Ejemplo: un vendedor le pregunta al asistente por WhatsApp">
-        <div class="tel-pantalla">
-          <div class="tel-cab">
-            <span class="tel-av"><svg viewBox="0 0 34 22" fill="none" aria-hidden="true"><path d="M3 18a14 14 0 0 1 28 0" stroke="#15232B" stroke-width="3" stroke-linecap="round"/><path d="M10 18a7 7 0 0 1 14 0" stroke="#15232B" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg></span>
-            <div><b>Asistente de ventas</b><small>en línea</small></div>
-          </div>
-          <div class="chat">
-            <p class="msg msg--yo">¿Cómo está Ferretería Central?<span class="msg-hora">9:14</span></p>
-            <div class="msg msg--ia">
-              <p><b>Ferretería Central</b></p>
-              <dl>
-                <div><dt>Saldo</dt><dd>Gs. 4.300.000</dd></div>
-                <div><dt>Factura vencida</dt><dd class="aviso">hace 8 días</dd></div>
-                <div><dt>Última compra</dt><dd>hace 34 días</dd></div>
-              </dl>
-              <p><b>Hoy:</b> cobrar la factura y ofrecer filtros (nunca los compró).</p>
-              <span class="msg-hora">9:14</span>
-            </div>
-            <p class="msg msg--yo">¿Hay stock del filtro FX-200?<span class="msg-hora">9:15</span></p>
-            <p class="msg msg--ia">Sí: 48 unidades en el depósito central. Gs. 85.000 c/u.<span class="msg-hora">9:15</span></p>
-          </div>
-        </div>
-        <figcaption class="tel-pie">Ejemplo con datos inventados</figcaption>
-      </figure>
     </div>
+    <p class="hero-pie">En pantalla: Entrena tu mente (caso real) y un asistente de ventas (ejemplo con datos inventados).</p>
   </section>
 
   <!-- 2. FRANJA DE CONFIANZA -->
@@ -132,7 +108,7 @@
     <div class="cont">
       <p class="kicker">Cómo funciona</p>
       <h2 class="h2" id="como-t">En cuatro pasos.</h2>
-      <p class="sub">No tenés que cambiar de sistema ni capacitar a nadie por semanas.</p>
+      <p class="sub">No tienes que cambiar de sistema ni capacitar a nadie por semanas.</p>
       <ol class="pasos">
         <li class="paso"><p class="paso-n">01</p><h3>Te mostramos una demo</h3><p>Con datos de tu rubro, para que veas cómo respondería en tu empresa.</p></li>
         <li class="paso"><p class="paso-n">02</p><h3>Lo conectamos a tu sistema</h3><p>Tu ERP, CRM o planillas. Solo lectura: tus datos no se tocan.</p></li>
@@ -151,7 +127,7 @@
       <ul class="seg">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg><b>Solo lectura</b><span>El asistente consulta tus sistemas, nunca los cambia.</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><b>Acceso por persona</b><span>Cada vendedor ve solo sus clientes.</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>Todo queda registrado</b><span>Sabés quién consultó qué y cuándo.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>Todo queda registrado</b><span>Sabes quién consultó qué y cuándo.</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg><b>Sin cobros sorpresa</b><span>Límite de uso con aviso al 80 %.</span></li>
       </ul>
     </div>
@@ -162,7 +138,7 @@
     <div class="cont">
       <p class="kicker">Precios</p>
       <h2 class="h2" id="pr-t">Claros desde el principio.</h2>
-      <p class="sub">Pagás por mes, con un límite de conversaciones. Nunca te llega un cobro sorpresa.</p>
+      <p class="sub">Pagas por mes, con un límite de conversaciones. Nunca te llega un cobro sorpresa.</p>
       <div class="grid2">
         <article class="card precio">
           <p class="etq">Atención al cliente</p>
@@ -190,10 +166,10 @@
       <div class="webs-cab">
         <div>
           <p class="kicker">También hacemos webs</p>
-          <h2 class="h2" id="webs-t">¿Necesitás una página web?</h2>
-          <p class="sub">Webs rápidas que te traen las consultas al WhatsApp. Desde 149.000 Gs./mes, primera versión en 48 horas.</p>
+          <h2 class="h2" id="webs-t">¿Necesitas una página web?</h2>
+          <p class="sub">Webs rápidas que te traen las consultas al WhatsApp. Desde 189.000 Gs./mes más activación, primera versión en 48 horas.</p>
         </div>
-        <a class="btn btn--oscuro" data-wa="Hola, quiero una página web" data-producto="Web" data-valor="149000" href="https://wa.me/595992955763?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener">Pedir mi web</a>
+        <a class="btn btn--oscuro" data-wa="Hola, quiero una página web" data-producto="Web" data-valor="189000" href="https://wa.me/595992955763?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener">Pedir mi web</a>
       </div>
       <div class="grid2">
         <a class="caso" href="https://entrenatumente.space" target="_blank" rel="noopener">
@@ -202,7 +178,7 @@
         </a>
         <a class="caso" href="demos/tava/" target="_blank" rel="noopener">
           <img src="img/caso-tava-foto.webp" width="1200" height="800" loading="lazy" alt="Demo de la web de una barbería en un celular">
-          <div><small>Demo · Barbería</small><h3>Barbería Tava</h3><p>Turnos con un toque por WhatsApp, cortes y precios a la vista.</p></div>
+          <div><small>Proyecto conceptual · Barbería</small><h3>Barbería Tava</h3><p>Turnos con un toque por WhatsApp, cortes y precios a la vista.</p></div>
         </a>
       </div>
     </div>
@@ -217,7 +193,7 @@
       </div>
       <div>
         <details><summary>¿El asistente toca mis sistemas?</summary><p>No. Solo lee los datos que necesita para responder. Lo que registra tu equipo se guarda aparte.</p></details>
-        <details><summary>¿Con qué sistemas se conecta?</summary><p>Con tu sistema de gestión (ERP), tu CRM, planillas de Excel o Google y WhatsApp. En la demo vemos qué usás vos.</p></details>
+        <details><summary>¿Con qué sistemas se conecta?</summary><p>Con tu sistema de gestión (ERP), tu CRM, planillas de Excel o Google y WhatsApp. En la demo vemos qué usas tú.</p></details>
         <details><summary>¿Mi equipo necesita capacitación?</summary><p>Casi nada. Le escriben por WhatsApp como a un compañero. Hacemos una charla corta de inicio.</p></details>
         <details><summary>¿Cuánto tarda en estar listo?</summary><p>Depende de tus sistemas. Después de la demo te pasamos una propuesta por etapas, con fechas.</p></details>
         <details><summary>¿Cómo pago?</summary><p>Por transferencia. La activación al empezar y después una cuota por mes.</p></details>
@@ -230,7 +206,7 @@
     <div class="cont contacto">
       <div>
         <h2 class="h2" id="fin-t">Hablemos de tu empresa.</h2>
-        <p class="sub">Contanos qué querés resolver y te mostramos una demo con datos de tu rubro.</p>
+        <p class="sub">Cuéntanos qué quieres resolver y te mostramos una demo con datos de tu rubro.</p>
         <div class="botones">
           <a class="btn btn--menta" data-wa="Hola, quiero agendar una demostración del asistente de IA" data-producto="Demo" href="https://wa.me/595992955763?text=Hola%2C%20quiero%20agendar%20una%20demostraci%C3%B3n%20del%20asistente%20de%20IA" target="_blank" rel="noopener">Agendar demostración</a>
         </div>
