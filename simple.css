@@ -255,3 +255,26 @@ a { color: inherit; text-decoration: none; }
   .trab-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .trab img { transition: none; } }
+
+/* ===== Qué hace, Cómo funciona y Seguridad en oscuro (dic. 2026) ===== */
+.franja--osc { background: #0F1B21; border-bottom: 1px solid rgba(207,227,220,.1); color: #EDF0EE; }
+.franja--osc svg { color: var(--menta); }
+.osc { background: #15232B; color: #EDF0EE; }
+.osc--2, .oscuro.osc { background: #0F1B21; }
+.osc .kicker { color: var(--menta); }
+.osc .sub { color: #CFE3DC; }
+.osc .h2 em { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 400; color: var(--menta); letter-spacing: -.02em; }
+.osc .card { background: linear-gradient(180deg, rgba(207,227,220,.06), rgba(207,227,220,.02)); border: 1px solid rgba(207,227,220,.12); transition: border-color .3s, transform .3s; }
+.osc .card:hover { border-color: rgba(159,212,198,.45); transform: translateY(-3px); }
+.osc .card .ic { background: rgba(159,212,198,.12); color: var(--menta); }
+.osc .card p { color: #CFE3DC; }
+.osc .paso { border-top: 1px solid rgba(207,227,220,.22); }
+.osc .pasos .paso .paso-n { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 400; font-size: 44px; line-height: 1; letter-spacing: 0; color: var(--menta); margin-bottom: 14px; }
+.osc .paso p { color: #CFE3DC; }
+.osc .seg li { background: rgba(207,227,220,.03); border-color: rgba(207,227,220,.12); }
+.osc .seg span { color: #CFE3DC; }
+/* Entradas suaves al bajar: el contenido se ve completo sin JS */
+@media (prefers-reduced-motion: no-preference) {
+  .con-js .aparece { opacity: 0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.16,1,.3,1), transform .9s cubic-bezier(.16,1,.3,1); }
+  .con-js .aparece.visible { opacity: 1; transform: none; }
+}
