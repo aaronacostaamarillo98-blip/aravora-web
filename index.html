@@ -19,7 +19,7 @@
 <script>document.documentElement.className="con-js"</script>
 <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="simple.css?v=0212h">
+<link rel="stylesheet" href="simple.css?v=1112">
 <script>
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -79,30 +79,35 @@
     </ul>
   </section>
 
-  <!-- 3. QUÉ HACE -->
-  <section class="sec osc" id="que-hace" aria-labelledby="qh-t">
-    <div class="cont">
-      <p class="kicker">Qué hace</p>
-      <h2 class="h2" id="qh-t">Menos tiempo buscando datos. <em>Más tiempo vendiendo.</em></h2>
-      <p class="sub">Un asistente que conoce a cada cliente y trabaja con los datos que tu empresa ya tiene.</p>
-      <div class="grid3">
-        <article class="card">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-          <h3>Asistente de ventas</h3>
-          <p>Saldo, deuda, stock, precios y qué ofrecer a cada cliente, en un mensaje. Desde la calle, en el celular.</p>
-        </article>
-        <article class="card">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg></span>
-          <h3>Atención al cliente</h3>
-          <p>Responde consultas a cualquier hora, toma pedidos y pasa la conversación a una persona cuando hace falta.</p>
-        </article>
-        <article class="card">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></span>
-          <h3>Resumen para la gerencia</h3>
-          <p>Cada semana: ventas, visitas, metas por vendedor y clientes que dejaron de comprar. Sin armar planillas.</p>
-        </article>
+  <!-- 3. QUÉ HACE: escena fija, un día con el asistente -->
+  <section class="escena" id="que-hace" aria-labelledby="qh-t">
+    <div class="escena-pin"><div class="cont escena-grid">
+      <div class="escena-txt">
+        <p class="kicker">Qué hace · un día con el asistente</p>
+        <p class="reloj" aria-hidden="true"><span id="reloj-dia">Martes</span> <b id="reloj-hora">09:12</b></p>
+        <h2 class="h2 escena-h" id="qh-t" aria-live="polite">Tu vendedor pregunta <em>desde la calle.</em></h2>
+        <p class="escena-p" id="escena-p">Sin llamar a la oficina ni buscar en planillas: le escribe al asistente por WhatsApp.</p>
+        <div class="barras" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
       </div>
-    </div>
+      <div class="chat-wrap">
+        <div class="chat" role="img" aria-label="Ejemplo de conversación: un vendedor consulta saldo y stock de un cliente, el asistente responde con datos del sistema, de noche atiende a un cliente y el lunes envía el resumen semanal a la gerencia.">
+          <div class="chat-cab"><span class="chat-av"><svg viewBox="0 0 64 40" aria-hidden="true"><g fill="none" stroke="#9FD4C6" stroke-width="4" stroke-linecap="round"><path d="M12 34a20 20 0 0 1 40 0"/><path d="M19 34a13 13 0 0 1 26 0" opacity=".6"/><path d="M26 34a6 6 0 0 1 12 0" opacity=".35"/></g></svg></span><div><b>Asistente de ventas</b><small id="chat-estado">en línea</small></div></div>
+          <div class="chat-cuerpo" id="chat">
+            <p class="m dia" data-s="0">Ayer</p>
+            <p class="m yo viejo" data-s="0">¿Precio de la pintura látex 20 L?<time>17:40</time></p>
+            <p class="m ia viejo" data-s="0">Gs. 385.000. Hay 46 en stock en el depósito central.<time>17:40</time></p>
+            <p class="m dia" data-s="0">Hoy</p>
+            <p class="m yo" data-s="0">¿Saldo y stock para Ferretería López?<time>09:12</time></p>
+            <p class="m sis" data-s="1"><span class="pulso"></span>Consultando tu sistema · solo lectura</p>
+            <p class="m ia" data-s="2"><b>Ferretería López</b>Saldo: Gs. 4.250.000, vence el viernes.<br>Stock: cemento 120 bolsas · varilla 8 mm 340 u.<br><span class="tip">Sugerencia: hace 30 días que no lleva pintura.</span><time>09:12</time></p>
+            <p class="m cli" data-s="3"><span class="quien">Cliente · 23:04</span>Hola, ¿tienen envío a Luque mañana?<time>23:04</time></p>
+            <p class="m ia" data-s="3">Sí, salimos a las 8:00. ¿Te paso el pedido con los precios de hoy?<time>23:04</time></p>
+            <div class="m resumen" data-s="4"><span class="quien">Lunes 08:00 · Gerencia</span><b>Resumen de la semana</b><ul><li><span>Ventas</span><b>Gs. 182 M</b></li><li><span>Visitas</span><b>64</b></li><li><span>Meta del equipo</span><b>87 %</b></li><li><span>Clientes sin comprar 30 días</span><b>5</b></li></ul></div>
+          </div>
+        </div>
+        <p class="chat-nota">Ejemplo con datos inventados.</p>
+      </div>
+    </div></div>
   </section>
 
   <!-- 4. CÓMO FUNCIONA -->
@@ -227,6 +232,8 @@
     </div>
   </section>
 
+  <section class="cierre" aria-hidden="true"><div class="cont"><span class="marca-xl" id="marca-xl">aravora</span></div></section>
+
 </main>
 
 <footer class="pie">
@@ -242,6 +249,8 @@
 
 <a class="wa" data-wa="Hola, quiero hablar con aravora" data-producto="Consulta general" href="https://wa.me/595992955763?text=Hola%2C%20quiero%20hablar%20con%20aravora" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 
-<script src="js/sitio.js?v=0212c"></script>
+<script src="js/lenis.min.js?v=1112"></script>
+<script src="js/sitio.js?v=1112"></script>
+<script src="js/escena.js?v=1112"></script>
 </body>
 </html>
